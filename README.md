@@ -1,5 +1,5 @@
 
-### Scientific Computing Enthusiast & Engineer
+### Engineering | Scientific Computing | Automation
 I'm passionate about scientific computing and engineering in my free time. I enjoy exploring the intersection of software, mathematics, physics, and engineering, building projects and learning through hands-on experimentation.
 
 <br/>
