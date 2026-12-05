@@ -2,6 +2,8 @@
 ### Engineering | Scientific Computing | Automation | Instrumentation 
 I'm passionate about scientific computing and engineering. I enjoy exploring the intersection of computing, mathematics, physics, and engineering, building projects and learning through hands-on experimentation.
 
+Industry 4.0 is a key in my projects. 
+
 <br/>
 <br/>
 
